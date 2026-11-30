@@ -6,13 +6,10 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
-  - "Send the lunch count to Mauricio (in your Gmail Drafts)"
-  - "Send the one-more-talk note to presenters (in your Gmail Drafts)"
-  - "Reply to Madhu Gupta (site link question) and Emily Cowley (asks for calendar invites)"
-  - "Remove the Google Meet links from the six presenter calendar invites"
-  - "Your 1:00 talk title?"
+  - "Schedule-send the day-before reminder for Tue Dec 1, 9:00 AM (in your Gmail Drafts)"
+  - "Delete the CFP reminder draft (the agent's delete was blocked)"
   - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
-  - "Delete the CFP reminder draft?"
+  - "Your 12:55 talk title"
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
   - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
@@ -34,7 +31,7 @@ proposals:
 rsvps:
   - {name: "Sarah Carvalho", dept: "Teaching + Learning Commons", mode: in person, received: 2026-10-28}
   - {name: "Robert Sah", dept: "BENG", mode: zoom, received: 2026-10-28}
-  - {name: "Stefan Llewellyn Smith", dept: "MAE", mode: in person, received: 2026-10-28}
+  - {name: "Stefan Llewellyn Smith", dept: "MAE", mode: regrets, received: 2026-11-30}
   - {name: "Zach Johnson", dept: "UCSD AI Strategy", mode: zoom, received: 2026-10-28}
   - {name: "Sadhika Malladi", dept: "CSE", mode: in person, received: 2026-10-28}
   - {name: "Garrison Cottrell", dept: "", mode: regrets, received: 2026-10-28}
@@ -48,7 +45,7 @@ rsvps:
   - {name: "Jennifer Mullin", dept: "", mode: in person, received: 2026-11-24}
   - {name: "Bob Continetti", dept: "Office of the EVC", mode: zoom, received: 2026-11-24}
   - {name: "Kumiko Haas", dept: "Teaching + Learning Commons", mode: zoom, received: 2026-11-24}
-counts: {in_person: 9, zoom: 6, presenters: 7, dietary_notes: 3}
+counts: {in_person: 8, zoom: 6, presenters: 7, dietary_notes: 3}
 log:
   - {date: 2026-10-22, action: "instance opened"}
   - {date: 2026-10-22, action: "date set"}
@@ -152,3 +149,9 @@ log:
   - {date: 2026-11-30, action: "site pushed"}
   - {date: 2026-11-30, action: "invites moved"}
   - {date: 2026-11-30, action: "drafted presenter note"}
+  - {date: 2026-11-30, action: "Slack instruction"}
+  - {date: 2026-11-30, action: "invites: Zoom in location"}
+  - {date: 2026-11-30, action: "drafted reminder"}
+  - {date: 2026-11-30, action: "lunch count sent"}
+  - {date: 2026-11-30, action: "presenter note sent"}
+  - {date: 2026-11-30, action: "ingested RSVP"}
