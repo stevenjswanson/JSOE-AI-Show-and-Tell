@@ -7,20 +7,20 @@ event:
 phase: announced
 needs_steve:
   - "Send the lunch count to Mauricio (in your Gmail Drafts)"
-  - "Send the presenter logistics email (in your Gmail Drafts)"
+  - "Send the one-more-talk note to presenters (in your Gmail Drafts)"
   - "Reply to Madhu Gupta (site link question) and Emily Cowley (asks for calendar invites)"
-  - "Remove the Google Meet links from the five presenter calendar invites"
+  - "Remove the Google Meet links from the six presenter calendar invites"
   - "Your 1:00 talk title?"
-  - "Jon Wade asked Nov 25 (CFP thread) whether he can present for 5 minutes. Reply?"
   - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
   - "Delete the CFP reminder draft?"
 lineup:
-  - {time: "12:00", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
-  - {time: "12:15", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
+  - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
+  - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
   - {time: "12:30", presenter: "Sadhika Malladi", title: "CSE 151B: project structure for learning to use AI well", status: pending}
-  - {time: "12:45", presenter: "Arun Kumar", title: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: confirmed}
-  - {time: "1:00", presenter: "Steve Swanson", title: "TBA", status: confirmed}
-  - {time: "1:15", presenter: "Nate Delson", title: "QUEST: A Student Guide to Learning in the Age of AI", status: confirmed}
+  - {time: "12:42:30", presenter: "Arun Kumar", title: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: confirmed}
+  - {time: "12:55", presenter: "Steve Swanson", title: "TBA", status: confirmed}
+  - {time: "1:07:30", presenter: "Nate Delson", title: "QUEST: A Student Guide to Learning in the Age of AI", status: confirmed}
+  - {time: "1:20", presenter: "Jon Wade", title: "From Artifacts to Judgment: A Critical-Thinking Loop for the Age of Generative AI", status: pending}
 proposals:
   - {name: "Robert Heath", dept: "ECE", topic: "AI workflow for reviewing/writing papers", status: overflow, received: 2026-10-29}
   - {name: "Alex Phan", dept: "CNE", topic: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: scheduled, received: 2026-10-29}
@@ -30,7 +30,7 @@ proposals:
   - {name: "Arun Kumar", dept: "CSE/DSC", topic: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: scheduled, received: 2026-10-28}
   - {name: "Shankar Subramaniam", dept: "BENG", topic: "", status: proposed, received: 2026-11-01}
   - {name: "Jack Silberman", dept: "", topic: "The Evolution of Physical AI at UC San Diego: A 10-Year Journey", status: proposed, received: 2026-10-30}
-  - {name: "Jon Wade", dept: "MAE", topic: "From Artifacts to Judgment: A Critical-Thinking Loop for the Age of Generative AI", status: proposed, received: 2026-11-05}
+  - {name: "Jon Wade", dept: "MAE", topic: "From Artifacts to Judgment: A Critical-Thinking Loop for the Age of Generative AI", status: scheduled, received: 2026-11-05}
 rsvps:
   - {name: "Sarah Carvalho", dept: "Teaching + Learning Commons", mode: in person, received: 2026-10-28}
   - {name: "Robert Sah", dept: "BENG", mode: zoom, received: 2026-10-28}
@@ -48,7 +48,7 @@ rsvps:
   - {name: "Jennifer Mullin", dept: "", mode: in person, received: 2026-11-24}
   - {name: "Bob Continetti", dept: "Office of the EVC", mode: zoom, received: 2026-11-24}
   - {name: "Kumiko Haas", dept: "Teaching + Learning Commons", mode: zoom, received: 2026-11-24}
-counts: {in_person: 9, zoom: 6, presenters: 6, dietary_notes: 3}
+counts: {in_person: 9, zoom: 6, presenters: 7, dietary_notes: 3}
 log:
   - {date: 2026-10-22, action: "instance opened"}
   - {date: 2026-10-22, action: "date set"}
@@ -147,3 +147,8 @@ log:
   - {date: 2026-11-27, action: "drafted presenter logistics"}
   - {date: 2026-11-30, action: "drafted lunch count"}
   - {date: 2026-11-30, action: "brief posted"}
+  - {date: 2026-11-30, action: "logistics sent"}
+  - {date: 2026-11-30, action: "Jon Wade added"}
+  - {date: 2026-11-30, action: "site pushed"}
+  - {date: 2026-11-30, action: "invites moved"}
+  - {date: 2026-11-30, action: "drafted presenter note"}
