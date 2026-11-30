@@ -6,6 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
+  - "Send the lunch count to Mauricio (in your Gmail Drafts)"
   - "Send the presenter logistics email (in your Gmail Drafts)"
   - "Reply to Madhu Gupta (site link question) and Emily Cowley (asks for calendar invites)"
   - "Remove the Google Meet links from the five presenter calendar invites"
@@ -144,3 +145,5 @@ log:
   - {date: 2026-11-25, action: "presenter reply"}
   - {date: 2026-11-25, action: "brief posted"}
   - {date: 2026-11-27, action: "drafted presenter logistics"}
+  - {date: 2026-11-30, action: "drafted lunch count"}
+  - {date: 2026-11-30, action: "brief posted"}
