@@ -6,6 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
+  - "Schedule-send the STARTING NOW draft for Wed Dec 2, 11:55 AM (in your Gmail Drafts)"
   - "Day-before reminder draft is gone from Drafts and not in Sent or Scheduled. Redraft it?"
   - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
   - "Your 12:55 talk title"
@@ -46,7 +47,8 @@ rsvps:
   - {name: "Kumiko Haas", dept: "Teaching + Learning Commons", mode: zoom, received: 2026-11-24}
   - {name: "Vlado Lubarda", dept: "CNE", mode: not stated, received: 2026-11-30}
   - {name: "Jian Luo", dept: "CNE", mode: zoom, received: 2026-11-30}
-counts: {in_person: 8, zoom: 7, presenters: 7, dietary_notes: 3}
+  - {name: "Lelli Van Den Einde", dept: "", mode: in person, received: 2026-12-01}
+counts: {in_person: 9, zoom: 7, presenters: 7, dietary_notes: 3}
 log:
   - {date: 2026-10-22, action: "instance opened"}
   - {date: 2026-10-22, action: "date set"}
@@ -160,3 +162,5 @@ log:
   - {date: 2026-11-30, action: "ingested RSVPs"}
   - {date: 2026-11-30, action: "presenter reply"}
   - {date: 2026-11-30, action: "reminder draft deleted"}
+  - {date: 2026-12-01, action: "ingested RSVP"}
+  - {date: 2026-12-01, action: "drafted STARTING NOW"}
