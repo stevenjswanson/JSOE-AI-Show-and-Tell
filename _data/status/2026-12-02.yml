@@ -6,7 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
-  - "Schedule-send the day-before reminder for Tue Dec 1, 9:00 AM (in your Gmail Drafts)"
+  - "Day-before reminder draft is gone from Drafts and not in Sent or Scheduled. Redraft it?"
   - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
   - "Your 12:55 talk title"
 lineup:
@@ -159,3 +159,4 @@ log:
   - {date: 2026-11-30, action: "sent CFP reminder"}
   - {date: 2026-11-30, action: "ingested RSVPs"}
   - {date: 2026-11-30, action: "presenter reply"}
+  - {date: 2026-11-30, action: "reminder draft deleted"}
