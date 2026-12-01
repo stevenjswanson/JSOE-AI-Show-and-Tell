@@ -6,6 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
+  - "Arun Kumar asks to present over Zoom (flood advisory). Reply draft \"Yes, Zoom is fine\" is in your Gmail Drafts"
   - "Schedule-send the STARTING NOW draft for Wed Dec 2, 11:55 AM (in your Gmail Drafts)"
   - "Day-before reminder draft is gone from Drafts and not in Sent or Scheduled. Redraft it?"
   - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
@@ -164,3 +165,4 @@ log:
   - {date: 2026-11-30, action: "reminder draft deleted"}
   - {date: 2026-12-01, action: "ingested RSVP"}
   - {date: 2026-12-01, action: "drafted STARTING NOW"}
+  - {date: 2026-12-01, action: "drafted reply to Arun"}
