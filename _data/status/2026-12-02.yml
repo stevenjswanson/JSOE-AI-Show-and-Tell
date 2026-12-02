@@ -14,7 +14,7 @@ needs_steve:
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
   - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
-  - {time: "12:30", presenter: "Sadhika Malladi", title: "CSE 151B: project structure for learning to use AI well", status: pending}
+  - {time: "12:30", presenter: "Sadhika Malladi", title: "CSE 151B: project structure for learning to use AI well", status: confirmed}
   - {time: "12:42:30", presenter: "Arun Kumar", title: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: confirmed}
   - {time: "12:55", presenter: "Steve Swanson", title: "TBA", status: confirmed}
   - {time: "1:07:30", presenter: "Nate Delson", title: "QUEST: A Student Guide to Learning in the Age of AI", status: confirmed}
@@ -166,3 +166,4 @@ log:
   - {date: 2026-12-01, action: "ingested RSVP"}
   - {date: 2026-12-01, action: "drafted STARTING NOW"}
   - {date: 2026-12-01, action: "drafted reply to Arun"}
+  - {date: 2026-12-01, action: "presenter confirmed"}
