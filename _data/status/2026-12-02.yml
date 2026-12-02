@@ -6,8 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
-  - "Arun Kumar asks to present over Zoom (flood advisory). Reply draft \"Yes, Zoom is fine\" is in your Gmail Drafts"
-  - "Schedule-send the STARTING NOW draft for Wed Dec 2, 11:55 AM (in your Gmail Drafts)"
+  - "Send the thanks + slides email to presenters (in your Gmail Drafts)"
   - "Release or overflow note for Jack Silberman?"
   - "Your 12:55 talk title"
 lineup:
@@ -168,3 +167,4 @@ log:
   - {date: 2026-12-01, action: "drafted reply to Arun"}
   - {date: 2026-12-01, action: "presenter confirmed"}
   - {date: 2026-12-02, action: "ingested regrets"}
+  - {date: 2026-12-02, action: "slides received"}
