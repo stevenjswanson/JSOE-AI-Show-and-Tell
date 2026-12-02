@@ -8,8 +8,7 @@ phase: announced
 needs_steve:
   - "Arun Kumar asks to present over Zoom (flood advisory). Reply draft \"Yes, Zoom is fine\" is in your Gmail Drafts"
   - "Schedule-send the STARTING NOW draft for Wed Dec 2, 11:55 AM (in your Gmail Drafts)"
-  - "Day-before reminder draft is gone from Drafts and not in Sent or Scheduled. Redraft it?"
-  - "Release or overflow notes for Jack Silberman and Shankar Subramaniam?"
+  - "Release or overflow note for Jack Silberman?"
   - "Your 12:55 talk title"
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
@@ -26,7 +25,7 @@ proposals:
   - {name: "Sadhika Malladi", dept: "CSE", topic: "CSE 151B: project structure for learning to use AI well", status: scheduled, received: 2026-10-28}
   - {name: "Nate Delson", dept: "MAE", topic: "QUEST: A Student Guide to Learning in the Age of AI", status: scheduled, received: 2026-11-03}
   - {name: "Arun Kumar", dept: "CSE/DSC", topic: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: scheduled, received: 2026-10-28}
-  - {name: "Shankar Subramaniam", dept: "BENG", topic: "", status: proposed, received: 2026-11-01}
+  - {name: "Shankar Subramaniam", dept: "BENG", topic: "", status: declined, received: 2026-12-01}
   - {name: "Jack Silberman", dept: "", topic: "The Evolution of Physical AI at UC San Diego: A 10-Year Journey", status: proposed, received: 2026-10-30}
   - {name: "Jon Wade", dept: "MAE", topic: "From Artifacts to Judgment: A Critical-Thinking Loop for the Age of Generative AI", status: scheduled, received: 2026-11-05}
 rsvps:
@@ -49,6 +48,7 @@ rsvps:
   - {name: "Vlado Lubarda", dept: "CNE", mode: not stated, received: 2026-11-30}
   - {name: "Jian Luo", dept: "CNE", mode: zoom, received: 2026-11-30}
   - {name: "Lelli Van Den Einde", dept: "", mode: in person, received: 2026-12-01}
+  - {name: "Shankar Subramaniam", dept: "BENG", mode: regrets, received: 2026-12-01}
 counts: {in_person: 9, zoom: 7, presenters: 7, dietary_notes: 3}
 log:
   - {date: 2026-10-22, action: "instance opened"}
@@ -167,3 +167,4 @@ log:
   - {date: 2026-12-01, action: "drafted STARTING NOW"}
   - {date: 2026-12-01, action: "drafted reply to Arun"}
   - {date: 2026-12-01, action: "presenter confirmed"}
+  - {date: 2026-12-02, action: "ingested regrets"}
