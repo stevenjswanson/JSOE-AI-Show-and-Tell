@@ -6,6 +6,7 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
+  - "Download the Zoom recording (MP4, transcript .vtt, chat .txt) into the 2026-12-02 Show and Tell Drive folder"
   - "Release or overflow note for Jack Silberman?"
   - "Your 12:55 talk title"
 lineup:
@@ -169,3 +170,4 @@ log:
   - {date: 2026-12-02, action: "slides received"}
   - {date: 2026-12-02, action: "sent thanks"}
   - {date: 2026-12-02, action: "slides received"}
+  - {date: 2026-12-02, action: "recording ready"}
