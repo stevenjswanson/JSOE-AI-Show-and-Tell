@@ -6,16 +6,14 @@ event:
   zoom: "https://ucsd.zoom.us/j/91093689214?pwd=INZo9wXA04B1s7tdxjwLAOEPF9CiuK.1"
 phase: announced
 needs_steve:
-  - "Send the reply to Arun Kumar (in your Gmail Drafts)"
-  - "Download the Zoom recording (MP4, transcript .vtt, chat .txt) into the 2026-12-02 Show and Tell Drive folder"
+  - "Send the reply to Mauricio with the RSVP list (in your Gmail Drafts)"
   - "Release or overflow note for Jack Silberman?"
-  - "Your 12:55 talk title"
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
   - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
   - {time: "12:30", presenter: "Sadhika Malladi", title: "CSE 151B: project structure for learning to use AI well", status: confirmed}
   - {time: "12:42:30", presenter: "Arun Kumar", title: "LLM-supported TA interviews for take-home projects (CSE/DSC 234)", status: confirmed}
-  - {time: "12:55", presenter: "Steve Swanson", title: "TBA", status: confirmed}
+  - {time: "12:55", presenter: "Steve Swanson", title: "Tales of Modern Software Engineering", status: confirmed}
   - {time: "1:07:30", presenter: "Nate Delson", title: "QUEST: A Student Guide to Learning in the Age of AI", status: confirmed}
   - {time: "1:20", presenter: "Jon Wade", title: "From Artifacts to Judgment: A Critical-Thinking Loop for the Age of Generative AI", status: confirmed}
 proposals:
@@ -175,3 +173,8 @@ log:
   - {date: 2026-12-03, action: "Kumar slides"}
   - {date: 2026-12-03, action: "drafted Kumar reply"}
   - {date: 2026-12-03, action: "Wade slides"}
+  - {date: 2026-12-07, action: "recording saved"}
+  - {date: 2026-12-07, action: "sent Kumar reply"}
+  - {date: 2026-12-07, action: "Slack instruction"}
+  - {date: 2026-12-07, action: "drafted thanks + materials"}
+  - {date: 2026-12-07, action: "drafted Mauricio reply"}
