@@ -8,6 +8,7 @@ phase: announced
 needs_steve:
   - "Send the reply to Mauricio with the RSVP list (in your Gmail Drafts)"
   - "Release or overflow note for Jack Silberman?"
+  - "Stop the two stalled clip renders so they can be rerun"
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
   - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
@@ -178,3 +179,4 @@ log:
   - {date: 2026-12-07, action: "Slack instruction"}
   - {date: 2026-12-07, action: "drafted thanks + materials"}
   - {date: 2026-12-07, action: "drafted Mauricio reply"}
+  - {date: 2026-12-07, action: "renders stalled"}
