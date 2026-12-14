@@ -12,6 +12,7 @@ needs_steve:
   - "Release or overflow note for Jack Silberman?"
   - "Stop the two stalled clip renders (no longer needed)"
   - "Send the slides request to Khojah and Malladi (in your Gmail Drafts)"
+  - "Date, time and location for the next show-and-tell?"
 lineup:
   - {time: "12:05", presenter: "Alex Phan", title: "Student Listening Campaign Results on Artificial Intelligence: In-Classroom and Career Preparation Insights", status: confirmed}
   - {time: "12:17:30", presenter: "Reem Khojah", title: "AI-assisted prototype to automate ABET student outcome reports", status: confirmed}
@@ -186,3 +187,4 @@ log:
   - {date: 2026-12-10, action: "clips cut"}
   - {date: 2026-12-10, action: "site built"}
   - {date: 2026-12-10, action: "drafted slides chase"}
+  - {date: 2026-12-14, action: "next date asked"}
