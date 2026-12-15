@@ -8,7 +8,6 @@ phase: announced
 needs_steve:
   - "OK to push the site with the seven clips and summaries? Share the clips (UCSD or anyone with the link)"
   - "Then send the thanks + materials email (in your Gmail Drafts)"
-  - "Send the reply to Mauricio with the RSVP list (in your Gmail Drafts)"
   - "Release or overflow note for Jack Silberman?"
   - "Stop the two stalled clip renders (no longer needed)"
   - "Send the slides request to Khojah and Malladi (in your Gmail Drafts)"
@@ -188,3 +187,4 @@ log:
   - {date: 2026-12-10, action: "site built"}
   - {date: 2026-12-10, action: "drafted slides chase"}
   - {date: 2026-12-14, action: "next date asked"}
+  - {date: 2026-12-15, action: "sent Mauricio reply"}
