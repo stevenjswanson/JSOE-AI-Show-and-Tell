@@ -7,9 +7,8 @@ event:
 phase: announced
 needs_steve:
   - "OK to push the site with the seven clips and summaries? Share the clips (UCSD or anyone with the link)"
-  - "Then send the thanks + materials email (in your Gmail Drafts)"
+  - "Then re-enter the website link in the thanks + materials email and send it (in your Gmail Drafts)"
   - "Release or overflow note for Jack Silberman?"
-  - "Stop the two stalled clip renders (no longer needed)"
   - "Send the slides request to Khojah and Malladi (in your Gmail Drafts)"
   - "Date, time and location for the next show-and-tell?"
 lineup:
@@ -188,3 +187,4 @@ log:
   - {date: 2026-12-10, action: "drafted slides chase"}
   - {date: 2026-12-14, action: "next date asked"}
   - {date: 2026-12-15, action: "sent Mauricio reply"}
+  - {date: 2026-12-21, action: "revised thanks draft"}
